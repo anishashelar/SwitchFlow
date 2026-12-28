@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monsoon Coffee House</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --green: #12473b;
+            --mint: #d8ebe2;
+            --paper: #fbfcfa;
+            --ink: #17211e;
+            --yellow: #f4b942
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            font-family: Figtree, Arial, sans-serif;
+            background: var(--paper);
+            color: var(--ink);
+            line-height: 1.6
+        }
+
+        h1,
+        h2,
+        h3,
+        .logo {
+            font-family: "Bricolage Grotesque", Arial, sans-serif;
+            line-height: 1.1
+        }
+
+        nav,
+        section,
+        footer {
+            padding-left: 8%;
+            padding-right: 8%
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 12px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            background: var(--green);
+            color: #fff
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-right: 22px
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 800
+        }
+
+        .hero {
+            background: var(--green);
+            color: #fff;
+            padding-top: 80px;
+            padding-bottom: 90px
+        }
+
+        .hero h1 {
+            font-size: clamp(44px, 8vw, 96px);
+            max-width: 11ch
+        }
+
+        .hero p {
+            max-width: 46ch;
+            margin: 22px 0 32px;
+            color: var(--mint);
+            font-size: 18px
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--yellow);
+            color: var(--ink);
+            padding: 14px 28px;
+            border-radius: 40px;
+            font-weight: 600;
+            text-decoration: none
+        }
+
+        section {
+            padding-top: 70px;
+            padding-bottom: 70px
+        }
+
+        h2 {
+            font-size: 36px;
+            margin-bottom: 28px
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            column-gap: 60px
+        }
+
+        .item {
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 18px 0;
+            border-bottom: 1px solid #cddbd4
+        }
+
+        .item h3 {
+            font-size: 20px
+        }
+
+        .item p {
+            color: #55665f;
+            font-size: 15px
+        }
+
+        .about {
+            background: var(--mint)
+        }
+
+        .about p {
+            max-width: 60ch;
+            font-size: 19px
+        }
+
+        .visit {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px
+        }
+
+        footer {
+            background: var(--ink);
+            color: #c5d1cc;
+            padding-top: 28px;
+            padding-bottom: 28px;
+            font-size: 14px
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <span class="logo">Monsoon Coffee House</span>
+        <div><a href="#menu">Menu</a><a href="#story">Our story</a><a href="#visit">Visit</a></div>
+    </nav>
+
+    <section class="hero">
+        <h1>Good coffee for rainy days</h1>
+        <p>Fresh South Indian beans, roasted in small batches and served with warm snacks all day.</p>
+        <a class="btn" href="#menu">See the menu</a>
+    </section>
+
+    <section id="menu">
+        <h2>Menu</h2>
+        <div class="menu">
+            <div class="item">
+                <div>
+                    <h3>Filter coffee</h3>
+                    <p>Strong, frothy, served in a steel tumbler</p>
+                </div><strong>₹90</strong>
+            </div>
+            <div class="item">
+                <div>
+                    <h3>Cappuccino</h3>
+                    <p>Double shot with steamed milk</p>
+                </div><strong>₹160</strong>
+            </div>
+            <div class="item">
+                <div>
+                    <h3>Cold brew</h3>
+                    <p>Steeped for 18 hours</p>
+                </div><strong>₹180</strong>
+            </div>
+            <div class="item">
+                <div>
+                    <h3>Masala chai</h3>
+                    <p>Ginger and cardamom</p>
+                </div><strong>₹70</strong>
+            </div>
+            <div class="item">
+                <div>
+                    <h3>Bun maska</h3>
+                    <p>Soft bun with salted butter</p>
+                </div><strong>₹80</strong>
+            </div>
+            <div class="item">
+                <div>
+                    <h3>Banana bread</h3>
+                    <p>Baked every morning</p>
+                </div><strong>₹140</strong>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="story">
+        <h2>Our story</h2>
+        <p>We started with one roaster and a few tables. Today we still roast every week, know our regulars by name and
+            never hurry anyone out.</p>
+    </section>
+
+    <section id="visit">
+        <h2>Visit us</h2>
+        <div class="visit">
+            <div>
+                <h3>Address</h3>
+                <p>12 Garden Lane, Pune</p>
+            </div>
+            <div>
+                <h3>Hours</h3>
+                <p>Every day, 8 am to 10 pm</p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>hello@monsooncoffee.example</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>© 2026 Monsoon Coffee House</footer>
+
+</body>
+
+</html>

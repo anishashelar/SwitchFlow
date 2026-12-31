@@ -1,0 +1,30 @@
+services:
+  blue:
+    build: .
+    container_name: switchflow-blue
+    environment:
+      APP_VERSION: "1.0"
+      TEMPLATE_DIR: "versions/blue/templates"
+    ports:
+      - "5001:5000"
+
+  green:
+    build: .
+    container_name: switchflow-green
+    environment:
+      APP_VERSION: "2.0"
+      TEMPLATE_DIR: "versions/green/templates"
+
+    ports:
+      - "5002:5000"
+  
+  nginx:
+    image: nginx:alpine
+    container_name: switchflow-nginx
+    ports:
+      - "8080:80"
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - blue
+      - green

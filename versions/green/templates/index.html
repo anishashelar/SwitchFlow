@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monsoon Coffee House | Version 2.0</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #f7f5ef;
+            color: #263b30;
+        }
+
+        header {
+            background: #183d30;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 25px;
+            font-weight: 700;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+        .hero {
+            min-height: 470px;
+            padding: 90px 8%;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(110deg, #e8eee3, #f7f5ef);
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .tag {
+            color: #b16c42;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(42px, 6vw, 68px);
+            line-height: 1.12;
+            margin: 20px 0;
+        }
+
+        .hero p {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #657268;
+            max-width: 520px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 28px;
+            background: #b16c42;
+            color: white;
+            text-decoration: none;
+            padding: 14px 28px;
+            border-radius: 5px;
+            font-weight: 600;
+        }
+
+        section {
+            padding: 75px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        .section-title p {
+            color: #788078;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .menu-card {
+            background: white;
+            padding: 28px;
+            border-radius: 12px;
+            border: 1px solid #e7e4da;
+            transition: transform 0.2s ease;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .menu-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .menu-card p {
+            color: #788078;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .price {
+            display: block;
+            margin-top: 18px;
+            color: #b16c42;
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .story {
+            background: #e8eee3;
+            text-align: center;
+        }
+
+        .story-content {
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .story h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            margin-bottom: 20px;
+        }
+
+        .story p {
+            color: #657268;
+            line-height: 1.9;
+            font-size: 16px;
+        }
+
+        .visit {
+            text-align: center;
+        }
+
+        .visit h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .visit p {
+            color: #657268;
+            line-height: 2;
+        }
+
+        footer {
+            background: #183d30;
+            color: #dce5dc;
+            text-align: center;
+            padding: 28px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero {
+                padding: 70px 8%;
+            }
+
+            section {
+                padding: 55px 8%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Monsoon Coffee House</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#story">Our Story</a>
+            <a href="#visit">Visit</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="tag">Freshly brewed. Slowly enjoyed.</span>
+                <h1>A little warmth in every cup.</h1>
+                <p>
+                    Discover carefully brewed coffee, comforting flavours,
+                    and a peaceful corner to slow down and enjoy the moment.
+                </p>
+                <a href="#menu" class="button">Explore Our Menu</a>
+            </div>
+        </section>
+
+        <section id="menu">
+            <div class="section-title">
+                <h2>Our Menu</h2>
+                <p>Simple favourites, made with care.</p>
+            </div>
+
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <h3>Filter Coffee</h3>
+                    <p>Traditional South Indian coffee with a rich, smooth flavour.</p>
+                    <span class="price">₹90</span>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Cappuccino</h3>
+                    <p>Espresso balanced with steamed milk and a soft foam layer.</p>
+                    <span class="price">₹160</span>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Cold Brew</h3>
+                    <p>Slow-steeped coffee served chilled and refreshingly smooth.</p>
+                    <span class="price">₹180</span>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Masala Chai</h3>
+                    <p>Indian tea brewed with warming spices and milk.</p>
+                    <span class="price">₹70</span>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Bun Maska</h3>
+                    <p>Soft, fresh bun served with a generous layer of butter.</p>
+                    <span class="price">₹80</span>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Banana Bread</h3>
+                    <p>Moist, freshly baked banana bread for a comforting treat.</p>
+                    <span class="price">₹140</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="story" id="story">
+            <div class="story-content">
+                <h2>More Than Just Coffee</h2>
+                <p>
+                    Monsoon Coffee House is a place for conversations,
+                    quiet mornings, rainy afternoons, and little breaks
+                    from busy days. Every cup is prepared with care,
+                    because we believe good coffee deserves good moments.
+                </p>
+            </div>
+        </section>
+
+        <section class="visit" id="visit">
+            <h2>Come Spend a Moment With Us</h2>
+            <p>Fresh coffee. Warm conversations. A welcoming space.</p>
+            <p>Monday – Sunday | 9:00 AM – 9:00 PM</p>
+        </section>
+    </main>
+
+    <footer>
+        © 2026 Monsoon Coffee House | SwitchFlow Green Version 2.0
+    </footer>
+
+</body>
+
+</html>
